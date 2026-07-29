@@ -14,3 +14,13 @@ elif age==18:
     print("You are eligible to vote")
 else:
     print("You are not eligible to vote")
+
+# nested if else statements
+if True:
+    print("naresh is a good boy")
+    if True:
+        print("nani is a good boy")
+    else:
+        print("nani is not a good boy")
+else:
+    print("naresh is not a good boy")
